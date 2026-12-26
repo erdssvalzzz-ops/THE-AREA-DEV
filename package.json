@@ -1,0 +1,14 @@
+{
+  "name": "the-area-dev-firebase-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:rules": "firebase emulators:exec --only database --project demo-the-area-dev \"node --test tests/database.rules.test.mjs\"",
+    "deploy:rules": "firebase deploy --only database --project discutions-forums",
+    "test": "firebase emulators:exec --only database --project demo-the-area-dev \"node --test tests/database.rules.test.mjs\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.1",
+    "firebase": "10.12.2"
+  }
+}
